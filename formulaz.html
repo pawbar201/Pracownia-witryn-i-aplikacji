@@ -9,7 +9,8 @@
             font-family: Arial, sans-serif;
             background-color: #f4f4f9;
             display: flex;
-            justify-content: center;
+            flex-direction: column;
+            align-items: center;
             padding: 30px;
             color: #111;
         }
@@ -126,6 +127,17 @@
         .buttons input:hover {
             background-color: #eaeaea;
         }
+        .powrot {
+            margin-top: 20px;
+        }
+        .powrot a {
+            color: #222;
+            text-decoration: none;
+            font-size: 14px;
+        }
+        .powrot a:hover {
+            text-decoration: underline;
+        }
     </style>
 </head>
 <body>
@@ -133,7 +145,7 @@
 <div class="form-container">
     <h1>Formularz zgłoszeniowy do OSP</h1>
 
-    <form action="#" method="post" onsubmit="alert('Formularz został wysłany!'); return false;">
+    <form action="#" method="post" onsubmit="alert('Formularz został wysłany!'); window.location.href = 'index.html'; return false;">
         
         <!-- Dane osobowe -->
         <div class="personal-data">
@@ -215,7 +227,7 @@
     </form>
 </div>
 
+<div class="powrot"><a href="index.html">← wróć</a></div>
+
 </body>
 </html>
-    <div class="powrot"><a href="index.html">wróć</a></div>
-</body></html>
